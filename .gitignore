@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Model files (large binaries)
+models/lstm_model.h5
+models/scaler.save
+
+# Spark checkpoints
+checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db

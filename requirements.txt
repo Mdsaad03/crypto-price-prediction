@@ -1,0 +1,9 @@
+kafka-python
+pyspark
+pandas
+numpy
+matplotlib
+tensorflow
+scikit-learn
+requests
+joblib
